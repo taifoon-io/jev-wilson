@@ -147,11 +147,11 @@
    }
   },
   {
-   "id": "live:0xdca0f0166bbc52a94073781d3971d8aa1938ef20:moonbeam",
+   "id": "live:0x00000000000000000000000000000000000000dEaD:moonbeam",
    "source": "live POST https://coord.taifoon.dev/v1/pools/quote",
-   "fixture": "tests/fixtures/live/0xdca0f0166bbc52a94073781d3971d8aa1938ef20.moonbeam.json",
+   "fixture": "tests/fixtures/live/0x00000000000000000000000000000000000000dEaD.moonbeam.json",
    "fetched_at": "2026-09-27T12:49:00Z",
-   "seller": "0xdca0f0166bbc52a94073781d3971d8aa1938ef20",
+   "seller": "0x00000000000000000000000000000000000000dEaD",
    "tenant": "moonbeam",
    "token": "GLMR",
    "k": 1,
