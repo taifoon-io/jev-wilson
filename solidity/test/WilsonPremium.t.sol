@@ -82,7 +82,7 @@ contract WilsonPremiumTest is VmTest {
         eq(WilsonPremium.premium(GLMR_10, 5, 2740), 42650000000000000, "2740/5");
         // 0xfcf0b00f8352dd193a671e40940c9a32396adb49: 62 graded, 2 incorrect
         eq(WilsonPremium.premium(GLMR_10, 2, 62), 1102050000000000000, "62/2");
-        // 0xdca0f0166bbc52a94073781d3971d8aa1938ef20: 1 delivered, 0 incorrect (not covered: 0.79 > 0.30)
+        // 0x000000000000000000000000000000000000dead: 1 delivered, 0 incorrect (not covered: 0.79 > 0.30)
         eq(WilsonPremium.premium(GLMR_10, 0, 1), 7934510000000000000, "1/0");
         require(!WilsonPremium.covered(0, 1) && WilsonPremium.covered(2, 62), "cover rule");
         // the plan's rows at 100 USDC

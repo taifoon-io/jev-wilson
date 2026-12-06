@@ -11,8 +11,8 @@
       "decimals": 18
     },
     "job_id": "0x5bf26c8eece0ca8a7cd3df7389860e323291b002f7e6ab6ce07470bf73a7027d",
-    "buyer": "0x90Db8Fb40a3429233B2a3ce5D143F3EdBca764bb",
-    "seller": "0xdcA0F0166bbc52a94073781d3971D8aA1938ef20",
+    "buyer": "0x000000000000000000000000000000000000dEaD",
+    "seller": "0x000000000000000000000000000000000000dEaD",
     "pool": "0x2F8e5378a2d850A18D857Ad8ad30F242B89E3a58",
     "price": "10000000000000000000",
     "premium_paid": "100000000000000000",
@@ -76,7 +76,7 @@
   },
   "next_premium": {
     "source": "live POST https://coord.taifoon.dev/v1/pools/quote {seller, tenant: moonbeam, price: 10 GLMR}, 2026-09-27T12:49:00Z",
-    "fixture": "tests/fixtures/live/0xdca0f0166bbc52a94073781d3971d8aa1938ef20.moonbeam.json",
+    "fixture": "tests/fixtures/live/0x000000000000000000000000000000000000dead.moonbeam.json",
     "k": 1,
     "n": 1,
     "price": "10000000000000000000",
